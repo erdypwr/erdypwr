@@ -1,4 +1,3 @@
-## erdyypwr
 
 Writing Telegram bots, Android tools, and automation scripts in Python and Kotlin.
 
