@@ -1,4 +1,3 @@
-
 Writing Telegram bots, Android tools, and automation scripts in Python and Kotlin.
 
 ### Projects
@@ -7,7 +6,8 @@ Writing Telegram bots, Android tools, and automation scripts in Python and Kotli
 - [**tiktok-cleaner**](https://github.com/erdypwr/tiktok-cleaner) — Android app to bulk-unfollow TikTok accounts locally using Accessibility Service.
 - [**tempat-sampah-pintar**](https://github.com/erdypwr/tempat-sampah-pintar) — ESP32 smart trash bin (2g–10g load cell, ultrasonic sensor) with PHP dashboard, WebSocket control, and PostgreSQL logging.
 - **gipwaynichbot** *(private)* — Telegram giveaway bot built with Telethon and MongoDB (inline sharing, anti-duplicate entries, scheduled draw).
+- **NexaPyroBot** *(private)* — Async Telegram multi-userbot built with Pyrogram, PyTgCalls, and MongoDB (interactive assistant bot, subscription lifecycle, self-service payment).
 
 ### Stack
 
-`Python` `Kotlin` `PHP` `Telethon` `MongoDB` `PostgreSQL`
+`Python` `Kotlin` `PHP` `Telethon` `Pyrogram` `MongoDB` `PostgreSQL`
