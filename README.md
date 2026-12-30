@@ -11,3 +11,4 @@ Writing Telegram bots, Android tools, and automation scripts in Python and Kotli
 ### Stack
 
 `Python` `Kotlin` `PHP` `Telethon` `Pyrogram` `MongoDB` `PostgreSQL`
+<!-- profile -->
